@@ -1,0 +1,9 @@
+target_playlist_name = "Smart Downloads"
+max_tracks    = 650                            # storage budget (~20 GB at lossless)
+recent_days   = 30                             # liked songs added within last N days
+top_terms     = ["short_term", "medium_term"]  # most-played windows to union
+recent_weight = 0.6                            # 0..1 — recency vs top-rank when over cap
+make_public   = false
+mix_ordering_enabled = true                    # BPM/key-aware stable order when API key is set
+mix_bpm_tolerance = 6.0                        # BPM distance treated as a close transition
+mix_key_weight = 0.35                          # 0..1 — harmonic weight vs BPM distance

@@ -1,0 +1,6 @@
+target_playlist_name = "Smart Downloads"
+max_tracks = 650
+recent_days = 30
+top_terms = ["short_term", "medium_term"]
+recent_weight = 0.6
+make_public = false

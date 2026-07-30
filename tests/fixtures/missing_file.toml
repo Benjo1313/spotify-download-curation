@@ -1,0 +1,6 @@
+target_playlist_name = "Test"
+max_tracks = 100
+recent_days = 30
+top_terms = ["short_term"]
+recent_weight = 0.5
+make_public = false

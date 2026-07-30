@@ -1,0 +1,18 @@
+# Secrets & tokens
+.env
+.cache
+.cache-*
+history.sqlite3
+history.sqlite3-*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/

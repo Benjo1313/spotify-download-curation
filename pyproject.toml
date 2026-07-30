@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spotify-smart-downloads"
+version = "0.1.0"
+description = "Curate a size-capped Spotify playlist from recently-added and most-played songs."
+requires-python = ">=3.11"
+dependencies = [
+    "spotipy>=2.23.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+smartdl = "smartdl.main:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"smartdl" = "src/smartdl"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.coverage.run]
+source = ["src/smartdl"]
+omit = ["src/smartdl/main.py"]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "if __name__ == .__main__.:",
+    "raise NotImplementedError",
+]

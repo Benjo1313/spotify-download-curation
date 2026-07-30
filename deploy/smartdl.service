@@ -1,0 +1,15 @@
+[Unit]
+Description=Spotify Smart Downloads curation
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/home/<user>/spotify-smart-downloads/.env
+WorkingDirectory=/home/<user>/spotify-smart-downloads
+ExecStart=/home/<user>/spotify-smart-downloads/.venv/bin/python -m smartdl.main
+User=<user>
+Group=<user>
+
+[Install]
+WantedBy=multi-user.target
